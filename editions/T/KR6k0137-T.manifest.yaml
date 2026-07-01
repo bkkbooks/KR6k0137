@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0137/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0137/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宗四分比丘隨門要略行儀
+  identifiers:
+    krp: KR6k0137
+    cbeta: T85n2791
+    cbeta_old_id: T85n2791
+    authorityid: CA0004811
+    json_key: T2791
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2791.xml
+    old_id: T85n2791
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0137_000-T.yaml, hash: 'sha256:4665f72bdfc088af93284ad44954d1ef84c1075e7b4ad3c98d179c2055e61975'}
+  - {seq: 1, filename: KR6k0137_001-T.yaml, hash: 'sha256:7a78b23982771e9860a3e4a4d81dc50762b844c2e2d40ebcce4506b9db6ddb97'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0137_000-T.markers.yaml, hash: 'sha256:b5ea780b30e2bfe414665a019b355680c8c142500f412e39e7ab49eabeac22ba'}
+  - {seq: 1, role: markers, filename: assets/KR6k0137_001-T.markers.yaml, hash: 'sha256:e85399330e3593933cbc42bbea8c9b16d93497611ca7e0798bbbf17eaa7b8159'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0137_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7307
+  label: 宗四分比丘隨門要略行儀
+  type: juan
+  level: 1
+hash: sha256:e1f15cce6877eb1a624fc755eb1d9b630bbfbb778c02bb0812e95bee048befdd

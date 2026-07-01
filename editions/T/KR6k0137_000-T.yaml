@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0137/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宗四分比丘隨門要略行儀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2791.xml
+    old_id: T85n2791
+hash: sha256:4665f72bdfc088af93284ad44954d1ef84c1075e7b4ad3c98d179c2055e61975

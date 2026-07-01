@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6k0137/v1
+canonical_location: https://kanripo.org/bkk/KR6k0137/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 宗四分比丘隨門要略行儀
+  identifiers:
+    alt_id:
+    - T85n2791
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2791.xml
+    old_id: T85n2791
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0137_000.yaml, hash: 'sha256:4665f72bdfc088af93284ad44954d1ef84c1075e7b4ad3c98d179c2055e61975'}
+  - {seq: 1, filename: KR6k0137_001.yaml, hash: 'sha256:8945aa7cfb5cce0e056949a9a597203b039a2aac219b093faa9ed370c789491e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0137_001.markers.yaml, hash: 'sha256:99934e38cb870ea803490e3f82056c05761eea801de4f1ad31cf052df627ea4f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0137_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7307
+  label: 宗四分比丘隨門要略行儀
+  type: juan
+  level: 1
+hash: sha256:4ea6ca0b6aeb9bce62c527747511553954b221a7cbe2559d0737683b2c287c78
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
