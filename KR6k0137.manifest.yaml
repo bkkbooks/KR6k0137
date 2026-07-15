@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0137/v1
 canonical_location: https://kanripo.org/bkk/KR6k0137/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 宗四分比丘隨門要略行儀
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6k0137_000.yaml, hash: 'sha256:4665f72bdfc088af93284ad44954d1ef84c1075e7b4ad3c98d179c2055e61975'}
-  - {seq: 1, filename: KR6k0137_001.yaml, hash: 'sha256:7a78b23982771e9860a3e4a4d81dc50762b844c2e2d40ebcce4506b9db6ddb97'}
+  - {seq: 1, filename: KR6k0137_001.yaml, hash: 'sha256:a41ac6008ccf312a35336cdbe4f060b788b1feb5b6146c4bcdb1f16a41207a97'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0137_000.markers.yaml, hash: 'sha256:bbdfdf772dac6cdcf5f94c9f02d1bf7bc73453b3c19318a1385fe1e2239dfdc9'}
-  - {seq: 1, role: markers, filename: assets/KR6k0137_001.markers.yaml, hash: 'sha256:0bb9a557f105d40929c5657630a291c9e03c73260a8f8b4b1b94399370f477cb'}
+  - {seq: 1, role: markers, filename: assets/KR6k0137_001.markers.yaml, hash: 'sha256:cf54025e33a3c94c522816a095dc8fddc50115ff67fab8ca6676029525760c9f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 宗四分比丘隨門要略行儀
   type: juan
   level: 1
-hash: sha256:61ed826444e3801518f8c039f19935047de538aa7f2047229621abb9b19b71d8
+hash: sha256:b5ffc23c2263f4f66bb594e894c46517cfc17cf73f2bf56b9fd94af7751fc257
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
